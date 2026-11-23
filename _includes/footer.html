@@ -31,6 +31,10 @@
       {%- include social.html -%}
     </div>
 
+    {% if site.footer.custom_text %}
+      <p class="footer-custom-text">{{ site.footer.custom_text | escape }}</p>
+    {% endif %}
+
   </div>
 
 </footer>

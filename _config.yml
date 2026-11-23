@@ -15,8 +15,6 @@ plugins:
 github_username: "julie-is-late"
 bsky_username: "@weeb.site"
 
-show_excerpts: true
-
 include:
   - _pages
   # - assets/
@@ -27,6 +25,7 @@ minima:
     - _pages/resume.md
     - _pages/blog.md
     - _pages/photography.md
+  show_excerpts: true
   skin: auto
   date_format: "%Y-%m-%d"
   # skin: solarized  ### only supported in 3.0, gh pages is 2.5.1
