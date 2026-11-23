@@ -17,17 +17,16 @@ bsky_username: "@weeb.site"
 
 show_excerpts: true
 
-header_pages:
-  - _pages/frontpage.md
-  - _pages/resume.md
-  - _pages/blog.md
-  - _pages/photography.md
-
 include:
   - _pages
   # - assets/
 
 minima:
+  nav_pages:
+    - _pages/frontpage.md
+    - _pages/resume.md
+    - _pages/blog.md
+    - _pages/photography.md
   skin: auto
   date_format: "%Y-%m-%d"
   # skin: solarized  ### only supported in 3.0, gh pages is 2.5.1
