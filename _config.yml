@@ -3,7 +3,7 @@ description: "System's Software Engineer Specializing in Compilers and Machine L
 
 author:
   name: "Julie Shapiro"
-  email: "j u l i e at weeb.site"
+  # email: "j u l i e at weeb.site"
 
 # theme: "minima"
 remote_theme: jekyll/minima
